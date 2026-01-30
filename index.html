@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FlowAI - AIを活用した業務効率化プラットフォーム。ドキュメント作成、データ分析、ワークフロー自動化でビジネスを加速。">
+  <meta name="keywords" content="AI, 業務効率化, 自動化, SaaS, ドキュメント作成, データ分析">
+  <title>FlowAI - AI業務効率化プラットフォーム</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-container">
+      <a href="#" class="logo">
+        <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="url(#logo-gradient)"/>
+          <path d="M10 16L14 20L22 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="logo-gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#6366F1"/>
+              <stop offset="1" stop-color="#8B5CF6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">FlowAI</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a href="#cta" class="btn btn-primary header-cta">無料で始める</a>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <nav class="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li><a href="#features" class="mobile-nav-link">Features</a></li>
+        <li><a href="#pricing" class="mobile-nav-link">Pricing</a></li>
+        <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+        <li><a href="#cta" class="btn btn-primary mobile-cta">無料で始める</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-container">
+        <h1 class="hero-title animate-fade-in-up">
+          AIで、あなたの仕事を<br>次のステージへ
+        </h1>
+        <p class="hero-subtitle animate-fade-in-up" style="animation-delay: 0.1s;">
+          ルーティンワークはAIに任せて、<br class="sp-only">本当に大切な仕事に集中しませんか?
+        </p>
+        <div class="hero-buttons animate-fade-in-up" style="animation-delay: 0.2s;">
+          <a href="#cta" class="btn btn-primary btn-lg">無料で始める</a>
+          <a href="#features" class="btn btn-secondary btn-lg">詳しく見る</a>
+        </div>
+        <div class="hero-scroll animate-fade-in-up" style="animation-delay: 0.4s;">
+          <span>Scroll</span>
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section class="problems" id="problems">
+      <div class="container">
+        <h2 class="section-title">こんなお悩みありませんか?</h2>
+        <div class="problems-grid">
+          <div class="problem-card">
+            <div class="problem-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="3"/>
+                <path d="M24 14V26L30 30" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="problem-title">毎日の定型業務に追われる</h3>
+            <p class="problem-text">同じような作業の繰り返しで、本来やるべき仕事に手が回らない</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="8" y="6" width="32" height="36" rx="2" stroke="currentColor" stroke-width="3"/>
+                <path d="M16 16H32M16 24H32M16 32H26" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="problem-title">資料作成に時間がかかる</h3>
+            <p class="problem-text">議事録、報告書、提案書...作成に何時間もかかってしまう</p>
+          </div>
+          <div class="problem-card">
+            <div class="problem-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 36L16 24L24 30L32 18L40 26" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="16" cy="24" r="3" fill="currentColor"/>
+                <circle cx="24" cy="30" r="3" fill="currentColor"/>
+                <circle cx="32" cy="18" r="3" fill="currentColor"/>
+                <circle cx="40" cy="26" r="3" fill="currentColor"/>
+              </svg>
+            </div>
+            <h3 class="problem-title">データ分析が追いつかない</h3>
+            <p class="problem-text">大量のデータを前に、何から手をつけていいかわからない</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">FlowAIの3つの強み</h2>
+        <div class="features-list">
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="12" y="8" width="40" height="48" rx="4" stroke="currentColor" stroke-width="3"/>
+                <path d="M22 22H42M22 32H42M22 42H34" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="48" cy="48" r="12" fill="#6366F1"/>
+                <path d="M44 48L47 51L53 45" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">スマートドキュメント</h3>
+              <p class="feature-text">
+                AIが文脈を理解し、議事録・報告書・提案書を自動生成。
+                あなたは確認して微調整するだけ。作成時間を最大80%削減できます。
+              </p>
+            </div>
+          </div>
+          <div class="feature-item feature-item-reverse">
+            <div class="feature-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 48L20 32L32 40L44 24L56 32" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="20" cy="32" r="4" fill="#6366F1"/>
+                <circle cx="32" cy="40" r="4" fill="#6366F1"/>
+                <circle cx="44" cy="24" r="4" fill="#6366F1"/>
+                <circle cx="56" cy="32" r="4" fill="#6366F1"/>
+                <rect x="8" y="8" width="16" height="16" rx="2" stroke="currentColor" stroke-width="3"/>
+                <path d="M12 20V16L20 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">インテリジェント分析</h3>
+              <p class="feature-text">
+                売上データ、顧客情報を自動分析し、意思決定に必要なインサイトを即座に提供。
+                複雑なデータも、わかりやすいレポートに変換します。
+              </p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="16" r="8" stroke="currentColor" stroke-width="3"/>
+                <circle cx="16" cy="48" r="8" stroke="currentColor" stroke-width="3"/>
+                <circle cx="48" cy="48" r="8" stroke="currentColor" stroke-width="3"/>
+                <path d="M32 24V32L20 42M32 32L44 42" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="32" cy="32" r="4" fill="#6366F1"/>
+              </svg>
+            </div>
+            <div class="feature-content">
+              <h3 class="feature-title">ワークフロー自動化</h3>
+              <p class="feature-text">
+                承認フロー、通知、タスク割り当てを自動化。
+                チーム全体の生産性を向上させ、ヒューマンエラーを防止します。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="container">
+        <h2 class="section-title section-title-light">導入企業の実績</h2>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-number">70<span class="stat-unit">%</span></div>
+            <div class="stat-label">作業時間削減</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50<span class="stat-unit">%</span></div>
+            <div class="stat-label">コスト削減</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">3<span class="stat-unit">倍</span></div>
+            <div class="stat-label">生産性向上</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="container">
+        <h2 class="section-title">料金プラン</h2>
+        <p class="section-subtitle">ビジネスの規模に合わせて選べる3つのプラン</p>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3 class="pricing-name">Starter</h3>
+              <div class="pricing-price">
+                <span class="price-amount">¥0</span>
+                <span class="price-period">/月</span>
+              </div>
+              <p class="pricing-desc">まずは試してみたい方に</p>
+            </div>
+            <ul class="pricing-features">
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>基本機能すべて</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>3ユーザーまで</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>5GBストレージ</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>メールサポート</li>
+            </ul>
+            <a href="#cta" class="btn btn-secondary btn-block">始める</a>
+          </div>
+          <div class="pricing-card pricing-card-featured">
+            <div class="pricing-badge">おすすめ</div>
+            <div class="pricing-header">
+              <h3 class="pricing-name">Pro</h3>
+              <div class="pricing-price">
+                <span class="price-amount">¥9,800</span>
+                <span class="price-period">/月</span>
+              </div>
+              <p class="pricing-desc">成長中のチームに最適</p>
+            </div>
+            <ul class="pricing-features">
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>全機能アクセス</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>無制限ユーザー</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>100GBストレージ</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>優先サポート</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>API連携</li>
+            </ul>
+            <a href="#cta" class="btn btn-primary btn-block">始める</a>
+          </div>
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3 class="pricing-name">Enterprise</h3>
+              <div class="pricing-price">
+                <span class="price-amount">要相談</span>
+              </div>
+              <p class="pricing-desc">大規模組織向け</p>
+            </div>
+            <ul class="pricing-features">
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>全機能アクセス</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>専用環境</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>SLA保証99.9%</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>専任カスタマーサクセス</li>
+              <li><svg class="check-icon" viewBox="0 0 20 20"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg>カスタム機能開発</li>
+            </ul>
+            <a href="#cta" class="btn btn-secondary btn-block">相談する</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title">導入企業様の声</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">
+                "導入後3ヶ月で資料作成時間が半分になりました。今では欠かせないツールです。チームメンバーからも好評で、導入して本当に良かったと思っています。"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">T</div>
+              <div class="author-info">
+                <div class="author-name">田中 太郎</div>
+                <div class="author-role">株式会社テックソリューション / マーケティング部長</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">
+                "データ分析が苦手な私でも、AIが提案してくれるので安心です。売上レポートの作成が驚くほど簡単になりました。"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div class="author-info">
+                <div class="author-name">鈴木 花子</div>
+                <div class="author-role">合同会社グロース / 代表取締役</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <p class="testimonial-text">
+                "ワークフロー自動化により、承認プロセスが大幅に改善。人的ミスも減り、チーム全体の生産性が向上しました。"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="author-avatar">Y</div>
+              <div class="author-info">
+                <div class="author-name">山田 健一</div>
+                <div class="author-role">株式会社イノベート / CTO</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <h2 class="section-title">よくあるご質問</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>導入にはどれくらい時間がかかりますか?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>アカウント作成後、すぐにご利用いただけます。基本的な設定は5分程度で完了し、チュートリアルに沿って操作すれば、初日から業務に活用できます。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>無料トライアルはありますか?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>はい、14日間の無料トライアルをご用意しています。クレジットカードの登録なしで、全機能をお試しいただけます。トライアル期間終了後も、Starterプランで継続利用可能です。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>セキュリティ対策について教えてください</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>FlowAIは、SOC2 Type II認証を取得し、全通信のSSL/TLS暗号化、データの暗号化保存、定期的なセキュリティ監査を実施しています。エンタープライズプランでは、専用環境でのご提供も可能です。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>既存システムとの連携は可能ですか?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Slack、Microsoft Teams、Google Workspace、Salesforceなど、主要なビジネスツールとの連携に対応しています。Proプラン以上では、APIを使用したカスタム連携も可能です。</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              <span>解約はいつでもできますか?</span>
+              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 9l-7 7-7-7"/>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>はい、いつでも解約可能です。解約手続きは管理画面から簡単に行えます。解約後も、契約期間終了までサービスをご利用いただけます。データのエクスポート機能もご用意しています。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+      <div class="container cta-container">
+        <h2 class="cta-title">今すぐFlowAIを始めましょう</h2>
+        <p class="cta-subtitle">
+          14日間の無料トライアルで、<br class="sp-only">AIによる業務効率化を体験してください
+        </p>
+        <a href="#" class="btn btn-white btn-lg cta-btn">無料で始める</a>
+        <p class="cta-note">クレジットカード不要・いつでも解約OK</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo footer-logo">
+            <svg class="logo-icon" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="32" height="32" rx="8" fill="url(#footer-logo-gradient)"/>
+              <path d="M10 16L14 20L22 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="footer-logo-gradient" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#6366F1"/>
+                  <stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="logo-text">FlowAI</span>
+          </a>
+          <p class="footer-desc">AIを活用した業務効率化プラットフォーム</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4 class="footer-heading">Product</h4>
+            <ul class="footer-list">
+              <li><a href="#features">機能一覧</a></li>
+              <li><a href="#pricing">料金プラン</a></li>
+              <li><a href="#">導入事例</a></li>
+              <li><a href="#">アップデート</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Company</h4>
+            <ul class="footer-list">
+              <li><a href="#">会社概要</a></li>
+              <li><a href="#">採用情報</a></li>
+              <li><a href="#">ブログ</a></li>
+              <li><a href="#">プレスキット</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Support</h4>
+            <ul class="footer-list">
+              <li><a href="#">ヘルプセンター</a></li>
+              <li><a href="#">お問い合わせ</a></li>
+              <li><a href="#">利用規約</a></li>
+              <li><a href="#">プライバシーポリシー</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 FlowAI Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
